@@ -29,9 +29,9 @@ function kept(act) {
   });
 }
 
-const APP = 'stonecad-app-af1ff07bd4';
-const FILES = 'stonecad-files-e0da9d4cec';
-const FIRST = [["./","page.html","81,40,24,4,112,49,102,88,122,167,109,117"],["./app-08ba9b929a.js","app-08ba9b929a.js"]];
+const APP = 'stonecad-app-1280f4e00e';
+const FILES = 'stonecad-files-4c863db852';
+const FIRST = [["./","page.html","229,56,90,68,199,145,136,46,230,191,106,100"],["./app-660a122a73.js","app-660a122a73.js"]];
 const ENGINE = ["pack/cad/LICENSE.txt","pack/cad/engine.wasm.gz","pack/pdf/jbig2.wasm.gz","pack/pdf/openjpeg.wasm.gz","pack/pdf/pdf.min.mjs.gz","pack/pdf/pdf.worker.min.mjs.gz"];
 const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8', txt: 'text/plain; charset=utf-8', jpg: 'image/jpeg', png: 'image/png' };
 const here = new URL('./', self.location.href);
